@@ -1,0 +1,306 @@
+{
+  "source": "（2026新年音乐会节目单）(1).xlsx",
+  "meta": {
+    "title": "新年研习",
+    "sourceName": "（2026新年音乐会节目单）(1).xlsx",
+    "questionCount": 643,
+    "chapterCount": 7,
+    "knowledgeCount": 34,
+    "starredCount": 58
+  },
+  "sheets": {
+    "选择题": {
+      "count": 343,
+      "starred": 25,
+      "byChapter": {
+        "1": 87,
+        "2": 66,
+        "3": 65,
+        "4": 11,
+        "5": 9,
+        "6": 35,
+        "7": 70
+      }
+    },
+    "判断题": {
+      "count": 61,
+      "starred": 12,
+      "byChapter": {
+        "1": 21,
+        "2": 9,
+        "3": 5,
+        "4": 2,
+        "5": 1,
+        "6": 18,
+        "7": 5
+      }
+    },
+    "填空题": {
+      "count": 163,
+      "starred": 14,
+      "byChapter": {
+        "1": 54,
+        "2": 33,
+        "3": 19,
+        "4": 8,
+        "5": 2,
+        "6": 20,
+        "7": 27
+      }
+    },
+    "简答题": {
+      "count": 76,
+      "starred": 7,
+      "byChapter": {
+        "1": 24,
+        "2": 6,
+        "3": 17,
+        "4": 3,
+        "5": 5,
+        "6": 9,
+        "7": 12
+      }
+    }
+  },
+  "duplicateGroups": [
+    {
+      "contentKey": "7f7f0533301b14c0",
+      "ids": [
+        "ch-11",
+        "ch-85"
+      ]
+    },
+    {
+      "contentKey": "5d27eebf7c8c9865",
+      "ids": [
+        "ch-12",
+        "ch-231"
+      ]
+    },
+    {
+      "contentKey": "c41f2d23365a59bd",
+      "ids": [
+        "ch-18",
+        "ch-87"
+      ]
+    },
+    {
+      "contentKey": "afc02c44898de141",
+      "ids": [
+        "ch-41",
+        "ch-331"
+      ]
+    },
+    {
+      "contentKey": "c54d9f32dc492c33",
+      "ids": [
+        "ch-42",
+        "ch-308"
+      ]
+    },
+    {
+      "contentKey": "a4f8fef8e223709a",
+      "ids": [
+        "ch-43",
+        "ch-309"
+      ]
+    },
+    {
+      "contentKey": "262205a203d3aedc",
+      "ids": [
+        "ch-73",
+        "ch-228"
+      ]
+    },
+    {
+      "contentKey": "310d046103467cdc",
+      "ids": [
+        "ch-89",
+        "ch-334"
+      ]
+    },
+    {
+      "contentKey": "20ebf4c10f459e50",
+      "ids": [
+        "ch-115",
+        "ch-166"
+      ]
+    },
+    {
+      "contentKey": "87d2eb9d31957220",
+      "ids": [
+        "ch-116",
+        "ch-119"
+      ]
+    },
+    {
+      "contentKey": "5aacf746426b49cd",
+      "ids": [
+        "ch-132",
+        "ch-195"
+      ]
+    },
+    {
+      "contentKey": "3010f427e13326fa",
+      "ids": [
+        "ch-163",
+        "ch-204"
+      ]
+    },
+    {
+      "contentKey": "10d80e4845181d97",
+      "ids": [
+        "ch-164",
+        "ch-229"
+      ]
+    },
+    {
+      "contentKey": "219e1e1b3c5914aa",
+      "ids": [
+        "ch-277",
+        "ch-342"
+      ]
+    },
+    {
+      "contentKey": "fb978222ae53e39b",
+      "ids": [
+        "tf-1",
+        "tf-57"
+      ]
+    },
+    {
+      "contentKey": "9dc9bac33ab191c3",
+      "ids": [
+        "tf-16",
+        "tf-18"
+      ]
+    },
+    {
+      "contentKey": "2e08e4cbc25e11cd",
+      "ids": [
+        "tf-41",
+        "tf-47"
+      ]
+    },
+    {
+      "contentKey": "f9d9f1646441cfd7",
+      "ids": [
+        "bl-17",
+        "bl-27"
+      ]
+    },
+    {
+      "contentKey": "d8c81bd8ecd599a4",
+      "ids": [
+        "bl-20",
+        "bl-153"
+      ]
+    },
+    {
+      "contentKey": "1f6d769a774d4531",
+      "ids": [
+        "bl-30",
+        "bl-61"
+      ]
+    },
+    {
+      "contentKey": "848d0636bb9ac96c",
+      "ids": [
+        "bl-31",
+        "bl-60"
+      ]
+    },
+    {
+      "contentKey": "18bf46c9be7fbc57",
+      "ids": [
+        "bl-34",
+        "bl-55"
+      ]
+    },
+    {
+      "contentKey": "8a19b4e187f2860c",
+      "ids": [
+        "bl-35",
+        "bl-72"
+      ]
+    },
+    {
+      "contentKey": "4c4944c06bcc0368",
+      "ids": [
+        "bl-36",
+        "bl-151"
+      ]
+    },
+    {
+      "contentKey": "782b6e59baae6527",
+      "ids": [
+        "bl-59",
+        "bl-128"
+      ]
+    },
+    {
+      "contentKey": "f965f41f13dfb1a5",
+      "ids": [
+        "bl-64",
+        "bl-97"
+      ]
+    },
+    {
+      "contentKey": "e9830bbfd95429fa",
+      "ids": [
+        "bl-75",
+        "bl-116"
+      ]
+    },
+    {
+      "contentKey": "f9a969ab7e0cd5bd",
+      "ids": [
+        "bl-92",
+        "bl-95"
+      ]
+    },
+    {
+      "contentKey": "3d20471b2aa7f245",
+      "ids": [
+        "bl-107",
+        "bl-108"
+      ]
+    },
+    {
+      "contentKey": "73eec2bafcb64c19",
+      "ids": [
+        "sa-6",
+        "sa-26"
+      ]
+    },
+    {
+      "contentKey": "cd42474caf341576",
+      "ids": [
+        "sa-14",
+        "sa-17"
+      ]
+    },
+    {
+      "contentKey": "bb79f4be393d0616",
+      "ids": [
+        "sa-18",
+        "sa-25"
+      ]
+    },
+    {
+      "contentKey": "802ac370cc7eb066",
+      "ids": [
+        "sa-37",
+        "sa-72"
+      ]
+    },
+    {
+      "contentKey": "363fdd536861f78d",
+      "ids": [
+        "sa-51",
+        "sa-53"
+      ]
+    }
+  ],
+  "cleanedPrivateCharacters": 53
+}

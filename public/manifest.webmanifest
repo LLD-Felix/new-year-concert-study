@@ -1,0 +1,19 @@
+{
+  "name": "新年研习",
+  "short_name": "新年研习",
+  "description": "章节练习、自由组卷、错题回顾与收藏复习。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f1e9",
+  "theme_color": "#152238",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
